@@ -392,3 +392,11 @@ function startCounter(){
 }
 startCounter();
 setInterval(startCounter,4000);
+new Typed("#typingText",{
+    strings:["Welcome to Campus Canteen","Fresh Food Available","Order Your favourite Food"],
+    typeSpeed:70,
+    backSpeed:40,
+    backDelay:1500,
+    loop:true,
+    showCursor:false
+});
