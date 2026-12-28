@@ -376,3 +376,8 @@ window.addEventListener("scroll", function () {
 (function () {
     console.log("Campus Canteen Application Initialized");
 })();
+AOS.init({
+    duration:1000,
+    once:false,
+    offset:100
+});

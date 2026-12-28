@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campus Canteen</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
     <script src="script.js" defer></script>
 </head>
 <body>
@@ -29,14 +31,14 @@
     <button onclick="welcomeMessage()">Welcome</button>
     <p id="welcomeResult"></p>
 </section>
-<section id="variables" class="section">
+<section id="variables" class="section" data-aos="fade-up">
     <h2>Module 1: JavaScript Variables & Scope</h2>
     <p>Variables are used to store data in JavaScript.</p>
     <p><b>var:</b> Function scoped | <b>let:</b> Block scoped | <b>const:</b> Cannot be reassigned</p>
     <button id="scopeBtn">Explore Variable Scope</button>
     <div id="scopeResult" class="result"></div>
 </section>
-<section id="functions" class="section">
+<section id="functions" class="section" data-aos="fade-right">
     <h2>Module 2: JavaScript Functions</h2>
     <p>Functions are reusable blocks of code.</p>
     <button id="declarationBtn">Function Declaration</button>
@@ -46,7 +48,7 @@
     <button id="iifeBtn">IIFE</button>
     <div id="functionResult" class="result"></div>
 </section>
-<section id="events" class="section">
+<section id="events" class="section" data-aos="fade-left">
     <h2>Module 3: JavaScript Events</h2>
     <h3>Mouse Events</h3>
     <div id="mouseBox" class="event-box">
@@ -67,7 +69,7 @@
     <p id="formResult"></p>
     <button id="formTest">Test Form Events</button>
 </section>
-<section id="triggers" class="section">
+<section id="triggers" class="section" data-aos="zoom-in">
     <h2>Module 4: Event Triggers & Event Handling</h2>
     <h3>Inline Event Handling</h3>
     <button onclick="inlineMessage()">Inline Click</button>
@@ -85,17 +87,17 @@
     <button id="customBtn">Generate Custom Event</button>
     <p id="triggerResult" class="result"></p>
 </section>
-<section id="popups" class="section">
+<section id="popups" class="section" data-aos="zoom-in">
     <h2>Module 5: JavaScript Popup Boxes</h2>
     <button id="alertBtn">Alert Box</button>
     <button id="confirmBtn">Confirm Order</button>
     <button id="promptBtn">Enter Customer Name</button>
     <p id="popupResult" class="result"></p>
 </section>
-<section id="menu" class="section">
+<section id="menu" class="section" data-aos="zoom-in">
     <h2>Food Menu & Shopping Cart</h2>
     <input type="text" id="foodSearch" placeholder="Search food items">
-    <div id="foodMenu" class="food-container"></div>
+    <div id="foodMenu" class="food-container" data-aos="fade-up"></div>
     <h3>Shopping Cart</h3>
     <div id="cart">
         <p>Your cart is empty.</p>
