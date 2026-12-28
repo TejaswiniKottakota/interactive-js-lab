@@ -381,3 +381,14 @@ AOS.init({
     once:false,
     offset:100
 });
+const foodcounter=new countUp.CountUp(
+    "foodcount",foods.length,{
+        duration:3
+    }
+);
+function startCounter(){
+    foodcounter.reset();
+    foodcounter.start();
+}
+startCounter();
+setInterval(startCounter,4000);

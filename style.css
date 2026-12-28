@@ -184,3 +184,15 @@ footer {
         padding: 17px;
     }
 }
+.food-counter{
+    text-align:center;
+    background:#f6f0eb;
+    padding:15px;
+    border-radius:8px;
+    margin:15px 0;
+}
+#foodcount{
+    font-size:40px;
+    color:#542b35;
+    margin:0;
+}
